@@ -63,4 +63,6 @@ The geometry tests cover scale clamping, contained sizing, and pan boundaries.
 - [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
 - Expo and React Native
 
-No license file is included. Public visibility alone does not grant permission to copy, modify, or redistribute the code.
+## License
+
+ZoomView is open source and available under the [MIT License](LICENSE).
